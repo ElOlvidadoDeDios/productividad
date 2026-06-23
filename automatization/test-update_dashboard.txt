@@ -1,0 +1,1 @@
+& "C:\Program Files\PowerShell\7\pwsh.exe" -File "D:\business_intelligence\productividad\automatization\update_dashboard.ps1"

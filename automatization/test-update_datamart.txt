@@ -1,0 +1,2 @@
+# Ejecutar script, usando Python y sus dependencias de un entorno virtual, en PowerShell
+& "D:\business_intelligence\productividad\.venv\Scripts\python.exe" "D:\business_intelligence\productividad\etl\data_ingestion\variation\variation-FctDiario_Real.py"
